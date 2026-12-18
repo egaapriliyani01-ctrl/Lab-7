@@ -1,0 +1,13 @@
+{
+  "name": "ega-apriliani/perpustakaan",
+  "description": "Proyek perpustakaan PHP dengan PSR-4 autoloading, Trait, dan Namespace",
+  "type": "project",
+  "require": {
+    "php": ">=8.2"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  }
+}
